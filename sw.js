@@ -1,4 +1,4 @@
-const CACHE = "gym-v3";
+const CACHE = "gym-v4";
 const ASSETS = [
   "./", "index.html", "manifest.webmanifest", "css/style.css",
   "vendor/pico.2.1.1.min.css", "vendor/chart.4.5.1.min.js", "vendor/firebase.js",
@@ -6,6 +6,7 @@ const ASSETS = [
   "js/autosave.js", "js/actions.js", "js/dialogs.js", "js/model.js", "js/ui.js", "js/csv.js",
   "js/views/login.js", "js/views/today.js", "js/views/session.js", "js/views/plans.js",
   "js/views/exercises.js", "js/views/history.js", "js/views/charts.js",
+  "vendor/fonts/sora-latin-600-normal.woff2", "vendor/fonts/sora-latin-700-normal.woff2",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"
 ];
 
